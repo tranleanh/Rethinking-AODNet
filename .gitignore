@@ -1,0 +1,15 @@
+# data, weights and images that are not redistributed (see README)
+datasets/
+references/
+# trained models (released as a zip) and generated outputs
+runs/
+logs/
+results/airlight_comparison/per_image/
+results/airlight_comparison/summary.csv
+results/k_airlight_checks/check2_*.json
+results/k_stats_official/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/

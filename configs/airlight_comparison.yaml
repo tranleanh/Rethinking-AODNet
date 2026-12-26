@@ -1,0 +1,9 @@
+# Settings shared by every training run (Sec. 6.1 of the paper)
+epochs: 30
+batch: 8
+crop: 256
+lr: 1.0e-4
+weight_decay: 1.0e-4
+clip: 0.1        # gradient-norm clipping, as in the paper
+u0: 1.5          # every model starts at 1/t = 1.5; null = PyTorch's random conv5 bias
+out: runs/airlight_comparison
